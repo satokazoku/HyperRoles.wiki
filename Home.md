@@ -1,1 +1,1 @@
-Welcome to the HyperRoles wiki!
+<img width="1000" height="auto" alt="HyperRoles-logo" src="https://github.com/user-attachments/assets/15b7bb4c-2aa4-4120-90dd-e391f95fc154" />
