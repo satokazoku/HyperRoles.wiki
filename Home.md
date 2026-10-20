@@ -5,6 +5,9 @@ This mod is not affiliated with Among Us or Innersloth LLC, and the content cont
 訳：この mod は Among Us または Innersloth LLC と提携しておらず、そこに含まれるコンテンツは Innersloth LLC によって承認または後援されていません。 ここに含まれるリソースの一部は Innersloth LLC の所有物です。 © Innersloth LLC。<br>
 
 # このMODについて
+> [!WARNING]
+> クライアントMODのためホスト含めすべての参加者が導入する必要があります
+
 - Among Usに役職や機能を追加するMODです。<br>
 現時点ではでは以下のような機能があります。<br>
 - 追加役職
