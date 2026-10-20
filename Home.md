@@ -9,5 +9,5 @@ This mod is not affiliated with Among Us or Innersloth LLC, and the content cont
 現時点ではでは以下のような機能があります。<br>
 - 追加役職
 - 4人未満でも開始可能
-- インポスター数の最小・最大の拡張
+- インポスター数の最小値・最大値の拡張
 - アウトロの追加情報
