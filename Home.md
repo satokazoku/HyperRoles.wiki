@@ -1,11 +1,13 @@
+> [!WARNING]
+> このMODはホスト含めすべての参加者が導入する必要があります
+> 未導入者がいる場合正常に動作しません
+
 # 免責事項
 This mod is not affiliated with Among Us or Innersloth LLC, and the content contained therein is not endorsed or otherwise sponsored by Innersloth LLC. Portions of the materials contained herein are property of Innersloth LLC. © Innersloth LLC.<br>
 <br>
 訳：この mod は Among Us または Innersloth LLC と提携しておらず、そこに含まれるコンテンツは Innersloth LLC によって承認または後援されていません。 ここに含まれるリソースの一部は Innersloth LLC の所有物です。 © Innersloth LLC。<br>
 
 # このMODについて
-> [!WARNING]
-> クライアントMODのためホスト含めすべての参加者が導入する必要があります
 
 - Among Usに役職や機能を追加するMODです。<br>
 現時点ではでは以下のような機能があります。<br>
