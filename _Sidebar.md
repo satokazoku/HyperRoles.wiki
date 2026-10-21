@@ -7,6 +7,7 @@
 <summary>インポスター陣営</summary>
 <ul>
   <li>[[シリアルキラー]]</li>
+  <li>[[カモフラージャー]]</li>
   <li>[[サイレントキラー]]</li>
 </ul>
 </details>
